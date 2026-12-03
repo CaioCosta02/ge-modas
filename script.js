@@ -3,7 +3,7 @@
 // =====================================================================
 
 // Número do WhatsApp: só números, com 55 + DDD + número. Ex.: "5511912345678"
-const WHATSAPP = "5511973238602";
+const WHATSAPP = "551111965598087";
 
 // Categorias do menu e dos filtros, nesta ordem.
 // Categorias sem peças aparecem como "Em breve".
